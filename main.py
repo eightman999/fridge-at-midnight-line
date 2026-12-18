@@ -1,6 +1,6 @@
 import os
 
-LINE = "I opened the fridge for water and the leftover cake looked at me like we had history."
+LINE = "I opened the fridge for water, but the cheesecake lit up like a stage and my diet quietly left the theatre."
 
 
 def main():
